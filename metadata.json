@@ -1,0 +1,205 @@
+{
+  "sounds" : [
+    {
+      "name" : "Creaky Door",
+      "color" : "5D4037",
+      "image" : "🚪",
+      "audioSource" : "[R29-47-Giant Door Creaks and Rattles](https://freesound.org/s/483357/) by [craigsmith](https://freesound.org/people/craigsmith/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A heavy old door creaking slowly open.",
+      "customSortIndex" : 0
+    },
+    {
+      "name" : "Knock Knock",
+      "color" : "6D4C41",
+      "image" : "✊",
+      "audioSource" : "[Knock on the door](https://freesound.org/s/256513/) by [HunteR4708](https://freesound.org/people/HunteR4708/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Someone knocking at the door.",
+      "customSortIndex" : 1
+    },
+    {
+      "name" : "Scream",
+      "color" : "C62828",
+      "image" : "😱",
+      "audioSource" : "[Screaming2](https://freesound.org/s/415353/) by [owly-bee](https://freesound.org/people/owly-bee/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A short, sharp scream.",
+      "customSortIndex" : 2
+    },
+    {
+      "name" : "Zombie",
+      "color" : "558B2F",
+      "image" : "🧟",
+      "audioSource" : "[Throat Vocal Groan](https://freesound.org/s/773750/) by [qubodup](https://freesound.org/people/qubodup/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A low, throaty zombie groan.",
+      "customSortIndex" : 3
+    },
+    {
+      "name" : "Chains",
+      "color" : "546E7A",
+      "image" : "⛓️",
+      "audioSource" : "[CHAINHndl_Chain Metal Rattle 02_KVV AUDIO_FREE](https://freesound.org/s/798148/) by [KVV_Audio](https://freesound.org/people/KVV_Audio/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Heavy chains rattling.",
+      "customSortIndex" : 4
+    },
+    {
+      "name" : "Heartbeat",
+      "color" : "AD1457",
+      "image" : "🫀",
+      "audioSource" : "[Heartbeat](https://freesound.org/s/250845/) by [LookIMadeAThing](https://freesound.org/people/LookIMadeAThing/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A racing heartbeat.",
+      "customSortIndex" : 5
+    },
+    {
+      "name" : "Toccata",
+      "color" : "4A148C",
+      "image" : "🎹",
+      "audioSource" : "[Dramatic Organ, B](https://freesound.org/s/401707/) by [InspectorJ](https://freesound.org/people/InspectorJ/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A dramatic haunted-house organ phrase.",
+      "customSortIndex" : 6
+    },
+    {
+      "name" : "Bats",
+      "color" : "37474F",
+      "image" : "🦇",
+      "audioSource" : "[Bat wings](https://freesound.org/s/546823/) by [Gammelsmurfen778](https://freesound.org/people/Gammelsmurfen778/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A bat's wings flapping past.",
+      "customSortIndex" : 7
+    },
+    {
+      "name" : "Cauldron",
+      "color" : "2E7D32",
+      "image" : "🧪",
+      "audioSource" : "[pan_boiling_water](https://freesound.org/s/317665/) by [Peacewaves](https://freesound.org/people/Peacewaves/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A pot bubbling and boiling.",
+      "customSortIndex" : 8
+    },
+    {
+      "name" : "Spooky Wind",
+      "color" : "455A64",
+      "image" : "🌬️",
+      "audioSource" : "[Wind howling](https://freesound.org/s/60861/) by [Benboncan](https://freesound.org/people/Benboncan/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Wind howling and wailing.",
+      "customSortIndex" : 9
+    },
+    {
+      "name" : "Bell Toll",
+      "color" : "795548",
+      "image" : "🔔",
+      "audioSource" : "[BellChurch](https://freesound.org/s/12651/) by [www.bonson.ca](https://freesound.org/people/www.bonson.ca/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A church bell tolling.",
+      "customSortIndex" : 10
+    },
+    {
+      "name" : "Theremin",
+      "color" : "00838F",
+      "image" : "🛸",
+      "audioSource" : "[Theremin -- a melodic fragment](https://freesound.org/s/426853/) by [Maria_Mannone](https://freesound.org/people/Maria_Mannone/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A wavering theremin melody.",
+      "customSortIndex" : 11
+    },
+    {
+      "name" : "Ghost Scream",
+      "color" : "B0BEC5",
+      "image" : "👻",
+      "audioSource" : "[Ghost Manifestation 1 - Scream from the Tomb ! WAV](https://freesound.org/s/423008/) by [OGsoundFX](https://freesound.org/people/OGsoundFX/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A ghostly wail from the tomb.",
+      "customSortIndex" : 12
+    },
+    {
+      "name" : "Undead",
+      "color" : "616161",
+      "image" : "💀",
+      "audioSource" : "[Moaning of the Dead, A](https://freesound.org/s/413150/) by [InspectorJ](https://freesound.org/people/InspectorJ/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "The moaning of the dead.",
+      "customSortIndex" : 13
+    },
+    {
+      "name" : "Horror Organ",
+      "color" : "311B92",
+      "image" : "🎼",
+      "audioSource" : "[Black and white horror film](https://freesound.org/s/259524/) by [paulnorthyorks](https://freesound.org/people/paulnorthyorks/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Old horror-movie organ music.",
+      "customSortIndex" : 14
+    },
+    {
+      "name" : "Slow Bats",
+      "color" : "263238",
+      "image" : "🦇",
+      "audioSource" : "[Bat Wings (Slow)](https://freesound.org/s/349224/) by [Natty23](https://freesound.org/people/Natty23/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Slow, leathery bat wings.",
+      "customSortIndex" : 15
+    },
+    {
+      "name" : "Low Bell",
+      "color" : "5D4037",
+      "image" : "🔔",
+      "audioSource" : "[church-bell 7am 200m 150920_0777](https://freesound.org/s/329682/) by [klankbeeld](https://freesound.org/people/klankbeeld/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A distant, low church bell.",
+      "customSortIndex" : 16
+    },
+    {
+      "name" : "Witch Cackle",
+      "color" : "6A1B9A",
+      "image" : "🧙",
+      "audioSource" : "[Witch Cackle](https://freesound.org/s/417826/) by [AntumDeluge](https://freesound.org/people/AntumDeluge/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A witch cackling.",
+      "customSortIndex" : 17
+    },
+    {
+      "name" : "Crows",
+      "color" : "212121",
+      "image" : "🐦‍⬛",
+      "audioSource" : "[crows](https://freesound.org/s/406818/) by [barkenov](https://freesound.org/people/barkenov/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Crows cawing over a graveyard.",
+      "customSortIndex" : 18
+    },
+    {
+      "name" : "Creaky Floor",
+      "color" : "8D6E63",
+      "image" : "🪵",
+      "audioSource" : "[CREAKING FLOOR LOCATION 1](https://freesound.org/s/650826/) by [courter](https://freesound.org/people/courter/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Old floorboards creaking underfoot.",
+      "customSortIndex" : 19
+    },
+    {
+      "name" : "Music Box",
+      "color" : "880E4F",
+      "image" : "🎶",
+      "audioSource" : "[Creepy Antique German Music Box](https://freesound.org/s/546072/) by [TheGloomWorker](https://freesound.org/people/TheGloomWorker/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A creepy antique music box.",
+      "customSortIndex" : 20
+    },
+    {
+      "name" : "Werewolf",
+      "color" : "3E2723",
+      "image" : "🐺",
+      "audioSource" : "[werewolf howls and growls](https://freesound.org/s/268504/) by [Bernuy](https://freesound.org/people/Bernuy/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A werewolf howling and growling.",
+      "customSortIndex" : 21
+    },
+    {
+      "name" : "Whispers",
+      "color" : "455A64",
+      "image" : "🗣️",
+      "audioSource" : "[Ghost Whispers](https://freesound.org/s/656439/) by [IENBA](https://freesound.org/people/IENBA/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "Ghostly voices whispering.",
+      "customSortIndex" : 22
+    },
+    {
+      "name" : "Lullaby",
+      "color" : "4527A0",
+      "image" : "🧸",
+      "audioSource" : "[Creepy Lullaby, A](https://freesound.org/s/412224/) by [InspectorJ](https://freesound.org/people/InspectorJ/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled from the Freesound preview.",
+      "description" : "A creepy lullaby.",
+      "customSortIndex" : 23
+    }
+  ],
+  "sorts" : "[{\"sortValue\":\"customSortIndex\",\"isForward\":true}]",
+  "name" : "Spooky",
+  "image" : "png",
+  "color" : "1B0F2E",
+  "duration" : 81,
+  "size" : 1647430,
+  "audioSource" : "Various",
+  "imageSource" : "[Hallowe'en](https://digitalcollections.nypl.org/items/510d47e3-477b-a3d9-e040-e00a18064a99), lithograph postcard, ca. 1910, from the New York Public Library, is in the public domain. Cropped.",
+  "description" : "Halloween sounds: creaking doors, rattling chains, ghosts, zombies, bats, bells, a witch's cackle and a haunted-house organ."
+}
